@@ -1,0 +1,12 @@
+# Fiyat değişikliği (csv, gorseller) Netlify'da yeni yayın başlatmaz: ücretsiz planda
+# her yayın 15 kredi harcar ve aylık 300 kredi bitince site kapanır.
+[build]
+  publish = "."
+  ignore = "bash netlify-atla.sh"
+
+# Güncel veri GitHub Pages'ten gelir, sitenin adresi değişmez.
+[[redirects]]
+  from = "/veri/*"
+  to = "https://muhammedcgr.github.io/menu/:splat"
+  status = 200
+  force = true
